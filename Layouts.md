@@ -1,4 +1,4 @@
-The {{My Project}} utilizes a unique layout system that makes it easy to customize how {{what?}} are displayed on your site.
+The UCF Document Plugin utilizes a unique layout system that makes it easy to customize how {{what?}} are displayed on your site.
 
 All of the layouts listed below are available with this plugin out-of-the-box.  With a little bit of custom code in your theme's functions.php file (or another plugin), you can change a certain part of how something is displayed, or create a totally custom layout.
 
