@@ -4,7 +4,7 @@
 
 [[Installation]]
 
-[[Tempaltes]]
+[[Templates]]
 
 [[Plugin Extensions and Overrides]]
 
