@@ -8,9 +8,6 @@
 
 [[Settings]]
 
-[[Shortcodes]]
-
-
 # For Developers
 
 [[Actions and Filters]]
