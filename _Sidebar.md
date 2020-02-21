@@ -1,5 +1,3 @@
-{{Modify this list as necessary for your wiki!}}
-
 # Overview
 
 [[Home]]
