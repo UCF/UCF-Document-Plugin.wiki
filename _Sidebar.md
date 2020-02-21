@@ -4,7 +4,7 @@
 
 [[Installation]]
 
-[[Layouts]]
+[[Tempaltes]]
 
 [[Plugin Extensions and Overrides]]
 
