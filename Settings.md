@@ -1,37 +1,11 @@
 ## Navigation
-- [{{Setting section 1}}](#{{setting-section-1}})
-- [{{Setting section 2}}](#{{setting-section-2}})
+- [General Settings](#general-settings)
 
 -----
 
-## {{Setting section 1}}
+## General Settings
 
-### {{Setting A}}
-**Default**: {{default value}}
+### Force Download
+**Default**: false (unchecked)
 
-{{Add field description and anything else that's notable about this setting}}
-
-### {{Setting B}}
-
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
------
-
-## {{Setting section 2}}
-
-### {{Setting C}}
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
-### {{Setting D}}
-
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
------
-
-{{Edit available sections and settings under each as necessary!}}
+When the "Force Download" setting is checked, files will automatically download instead of opening in browser. For example, PDFs generally open within most browsers, but with this setting checked, they would be downloaded instead.
