@@ -6,8 +6,6 @@
 
 [[Templates]]
 
-[[Plugin Extensions and Overrides]]
-
 [[Settings]]
 
 [[Shortcodes]]
