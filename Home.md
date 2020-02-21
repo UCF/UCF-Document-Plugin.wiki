@@ -5,12 +5,12 @@ Welcome to the UCF Document Plugin wiki! This documentation is intended for anyo
 
 ## About this plugin
 
-The UCF Document Plugin is a WordPress plugin developed by UCF Web Communications, intended for {{Who/What? Brief, 1-2 lines}}.
+The UCF Document Plugin is a WordPress plugin developed by UCF Web Communications, intended for providing a tool for hosting documents while allowing for more control over permalinks and the overall structure of those documents.
 
 ### Project goals
-{{Outline or explain, in detail, the specific goals and purpose of this plugin, and why it exists.}}
+The UCF Document Plugin intends to provide a set of tools for simple document management on a WordPress site. It's primary focus is on providing back end tools for management, especially of permalink structures. It is _not_ intended to be a fully featured document management system. It does not provide tools for managing authorization, version control, or many other features a full fledged document management system would provide.
 
-{{Clarify any expectations or requirements for sites using this plugin; e.g. "This plugin is designed to pull data exclusively from [source].  While this plugin may work successfully against other data sources, doing so may lead to unexpected behavior in future releases.  We do not support its usage with data sources other than [source]."}}
+However, it does provide the ability to host a document at a particular URL, and then allows for the update of that document without the URL changing. It also provides some simple taxonomies for management that can be used by other plugins to display documents in a structured way.
 
 ### Should I use this plugin on my site?
-{{Include a description of an intended audience, which ties back into the project's goals.}}
+If you need a simple solution for managing and replacing documents on your site, while minimizing broken links or the need for redirects, this plugin should do the trick.
