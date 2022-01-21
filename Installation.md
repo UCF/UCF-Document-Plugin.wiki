@@ -10,13 +10,6 @@ This plugin is developed and tested against WordPress 5.0.0+ and PHP 5.6.x+ and 
 
 While this plugin should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
 
-### Supported plugins
-The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with UCF Document Plugin.
-
-For more information on how these plugins are extended in UCF Document Plugin, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
-
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
-
 -----
 
 ## Installation instructions
