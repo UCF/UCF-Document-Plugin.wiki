@@ -23,4 +23,4 @@ The included template does not return a webpage, so the user will not leave the 
 
 To create a new template for documents, create a `single-document.php` file within your theme. Within this template, you can follow similar logic to what is used in [the default template](https://github.com/UCF/UCF-Document-Plugin/blob/master/templates/single-document.php), or you can provide your own. Note that if you are not providing a visual template, be sure to not call `wp_head` or `wp_footer` and be sure to `return` or `exit` at the end of any logical branch.
 
-It is also recommended to handle 404 logic within your template if the file does not exist. Because uploaded documents are pointing to media objects within WordPress, it's possible for the actual file a document points to to be deleted without the document file being aware.
+It is also recommended to handle 404 logic within your template if the file does not exist. Because uploaded documents are pointing to media objects within WordPress, it's possible for the actual file a document points to to be deleted without the document post being aware.
